@@ -7,7 +7,6 @@ import {
   SiLua,
   SiTailwindcss,
   SiMysql,
-  SiPostgresql,
   SiExpress,
   SiReact,
   SiNodedotjs,
