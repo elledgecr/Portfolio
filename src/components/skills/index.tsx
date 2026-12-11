@@ -38,7 +38,7 @@ const initialSkillData: Array<SkillData> = [
   {
     name: "Python",
     icon: SiPython,
-    percentage: 80,
+    percentage: 70,
     active: false,
   },
   {
@@ -56,31 +56,25 @@ const initialSkillData: Array<SkillData> = [
   {
     name: "Tailwind",
     icon: SiTailwindcss,
-    percentage: 70,
+    percentage: 40,
     active: false,
   },
   {
     name: "Node.JS",
     icon: SiNodedotjs,
-    percentage: 80,
+    percentage: 85,
     active: false,
   },
   {
     name: "Express JS",
     icon: SiExpress,
-    percentage: 70,
+    percentage: 60,
     active: false,
   },
   {
     name: "MySQL",
     icon: SiMysql,
-    percentage: 60,
-    active: false,
-  },
-  {
-    name: "PostgreSQL",
-    icon: SiPostgresql,
-    percentage: 50,
+    percentage: 40,
     active: false,
   },
 ];

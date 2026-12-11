@@ -15,43 +15,44 @@ interface WorkExperienceListing {
 
 const works: Array<WorkExperienceListing> = [
   {
-    title: "Shift Manager",
+    title: "AI Training & Evaluation Contractor",
+    company: "Scale AI",
+    date: "October 5, 2024 - April 2026",
+    description: [
+      "Wrote and evaluated JavaScript and TypeScript prompts and responses used to train state-of-the-art AI language models, across many projects with different rubrics and quality standards.",
+      "Compared batches of model responses and rated correctness, quality, and low-effort output, and corrected hallucinations in code and technical answers.",
+    ],
+  },
+  {
+    title: "Contract Developer (Front-End, UI/UX focus)",
+    company: "Peak Agile Solutions",
+    date: "March 2025 - June 2026",
+    description: [
+      "Built front-end UI for client applications in C# with Blazor (web) and .NET MAUI (mobile), about 10 hours a week.",
+      "Integrated REST APIs into data-driven interfaces; tested and debugged UI for performance and accessibility.",
+      "Used AI models as development tools for code review, test creation, and security review.",
+    ],
+  },
+  {
+    title: "Founder & Lead Full Stack Developer",
+    company: "Interbyte Studios",
+    date: "October 2018 - PRESENT",
+    description: [],
+  },
+  {
+    title: "Kitchen Manager",
     company: "Buffalo Wild Wings",
     date: "March 6, 2022 - PRESENT",
     description: [
-      "Led over 15 employees across different departments, overseeing daily operations, inventory management, and labor hour allocations to maintain staffing levels.",
-      "Ran daily server/bartender and cash drawer checkouts, completed daily safe counts, and ensured smooth shifts.",
+      "Promoted three times since joining in March 2022: Line Cook → Certified Trainer (2023) → Shift Manager (2024) → Kitchen Manager (August 2025 to present; running the kitchen since May 2025).",
+      "Lead a kitchen team of 20 through high-volume service, covering scheduling, inventory, and food-safety standards.",
       "Conducted first-round interviews for potential hires, providing input on staffing decisions.",
-      "Trained numerous newly hired employees over 2 years on safety, company core values, guest service, cleanliness, teamwork,communication, and the roles those things play during a shift.",
-      "Ensured morning and night shifts were properly equipped with the stock and clean equipment necessary for each shift, at minimum 4 days a week.",
-      "Both closed and opened store kitchens, maintaining cleanliness and ticket times throughout each shift, ensuring food quality and guest experience.",
+      "Trained numerous newly hired employees over 2 years on safety, company core values, guest service, cleanliness, teamwork, communication, and the roles those things play during a shift.",
+      "Cut average ticket time from 22 to 14 minutes since taking over the kitchen in May 2025; tickets running past the 15-minute company goal fell from 28% to 13%.",
+      "Improved food cost variance from -1.2% year to date (Does Not Meet Expectations) at takeover to -0.76% by the end of 2025, and have averaged -0.5% in 2026, rated Exceeds Expectations in nearly every month since I took over.",
+      "Passed every Food Safety and Cleanliness Audit with over a 90% since becoming Kitchen Manager and assuming the responsibility."
     ],
   },
-  {
-    title: "Software Engineer | Prompt Engineer",
-    company: "Scale AI",
-    date: "October 5, 2024 - March 6th, 2025",
-    description: [
-      "Engineered hundreds of precise and creative prompts to improve SOTA (State of the Art) AI models, enhancing response accuracy and data integrity.",
-      "Reviewed and refined peer-generated prompts to ensure alignment with company standards and maintain high-quality data models.",
-      "Collaborated with global, cross-functional teams to implement AI-driven solutions, leveraging JavaScript, Python, and industry-leading libraries.",
-      "Utilized continuous feedback loops to refine prompt strategies, resulting in measurable improvement to model performance.",
-    ],
-  },
-  {
-    title: "Full Stack Developer",
-    company: "Interbyte Studios | Contract",
-    date: "October 28, 2018 - January 12, 2024",
-    description: [
-      "Operated within a CI/CD workflow using unit and integration testing, development, testing, and production environments.",
-      "Managed team workflow via GitHub for version control.",
-      "Developed projects entirely in TypeScript for scalability and readability, utilized React to foster a fast and responsive frontend.",
-      "Oversaw project timelines, ensuring timely delivery and consistency in quality, contributing to over 50,000 lines of peer-reviewed code.",
-      "Evaluated user feedback to refine interfaces, leading to enhanced user satisfaction and performance improvements across multiple projects.",
-      "Developed and implemented unique UI designs, balancing aesthetic appeal with functionality to elevate the overall user experience.",
-      "Engaged in constant learning and adaptation of new technologies, enhancing skills in TypeScript, Rust, and PostgreSQL for project success."
-    ],
-  }  
 ];
 
 /**

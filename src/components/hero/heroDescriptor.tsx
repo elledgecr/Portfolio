@@ -21,7 +21,7 @@ const HeroDescriptor: React.FC = () => {
       </div>
 
       <p className="max-w-lg text-white mb-6" data-testid="heroDescription">
-        Software Engineering Student. Advocate of deep learning and keeping an
+        Software Engineer. Advocate of deep learning and keeping an
         open mind.
       </p>
     </>
